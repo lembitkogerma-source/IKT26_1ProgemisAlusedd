@@ -3,6 +3,7 @@
     internal class Program
     {
         static void Main(string[] args)
+        
         {
             Console.WriteLine("Hello, World!");
             // vaja teha string array H, e, l, l, o
